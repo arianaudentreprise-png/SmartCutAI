@@ -1,0 +1,6 @@
+{
+  "name": "SmartCut AI",
+  "description": "AI-powered automatic video editor with auto silence removal, subtitle generation, and vertical export optimizations using FFmpeg and Whisper AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["video_processing", "transcription", "ai_editing"]
+}
